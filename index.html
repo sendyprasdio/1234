@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DRAGON | Community Meme Coin</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+
+  <!-- HEADER / NAVBAR -->
+<header data-aos="fade-down" data-aos-duration="800" class="navbar">
+  <div class="navbar-container">
+    <a href="#" class="logo">
+      <img src="Dragon.png" alt="DRAGON Logo">
+      DRAGON
+    </a>
+
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#how-to-buy">Token</a>
+    </nav>
+
+    <div class="lang-switcher">
+      <button id="idBtn">ID</button>
+      <button id="enBtn">EN</button>
+    </div>
+
+    <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+      ☰
+    </button>
+  </div>
+</header>
+
+
+
+
+
+  <!-- HERO -->
+<section id="hero" class="hero">
+  <div  class="hero-inner">
+    
+    <!-- KIRI (TEXT + BUTTON + CONTRACT ADDRESS) -->
+    <div data-aos="fade-down" data-aos-duration="1500" class="hero-content">
+      <h1 data-lang-id="DRAGON" data-lang-en="DRAGON">DRAGON</h1>
+      <p data-lang-id="Bangun Kuat. Tumbuh Bersama. Dominasi Masa Depan." 
+        data-lang-en="Build Strong. Grow Together. Dominate the Future.">
+        Build Strong. Grow Together. Dominate the Future.
+      </p>
+    
+      <!-- BUY TOKEN BUTTON -->
+      <div data-aos="fade-down" data-aos-duration="2000" class="btn-group">
+       <a href="#how-to-buy" class="btn primary" 
+          data-lang-id="🔥 Beli Token ⬇️" 
+          data-lang-en="🔥 Buy Token ⬇️">
+                    🔥 Buy Token ⬇️
+</a>
+      </div>
+
+
+      <!-- CONTRACT ADDRESS -->
+      <div data-aos="fade-down" data-aos-duration="2500" id="hero" class="ca-section">
+        <span class="ca-label">Contract Address</span>
+        <div class="ca-box" onclick="copyCA()">
+          HDXJehaWuZckkcBHvh5VaKZPSrCGNs8oFawrz8HzjBAb
+        </div>
+      </div>
+    </div>
+
+    <!-- KANAN (IMAGE) -->
+    <div data-aos="fade-down" data-aos-duration="3000" class="hero-image">
+      <img src="Dragon.png" alt="Dragon">
+    </div>
+
+  </div>
+</section>
+
+<script>
+function copyCA(){
+  const ca = "DJRg1j3S2d73Dk9uedG6gsuh7rdGkRkdeg5APCVrpump";
+  navigator.clipboard.writeText(ca).then(() => {
+    alert("✅ Contract Address berhasil disalin");
+  });
+}
+</script>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+  <div class="about-text">
+
+    <h2  data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500" data-lang-id="Tentang DRAGON" data-lang-en="About DRAGON">About DRAGON</h2>
+    <p  data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500" data-lang-id="DRAGON adalah proyek blockchain berbasis komunitas yang dirancang untuk membangun ekosistem yang kuat dengan prinsip fair launch, utilitas jangka panjang, dan pertumbuhan yang berkelanjutan."
+       data-lang-en="DRAGON is a community-based blockchain project designed to build a strong ecosystem with principles of fair launch, long-term utility, and sustainable growth.">
+      DRAGON adalah proyek blockchain berbasis komunitas yang dirancang untuk membangun
+      ekosistem yang kuat dengan prinsip fair launch, utilitas jangka panjang, dan
+      pertumbuhan yang berkelanjutan.
+    </p>
+    <p data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500" data-lang-id="Terinspirasi dari filosofi naga—kekuatan, ketahanan, dan dominasi—DRAGON bertujuan menciptakan nilai nyata melalui staking, NFT, dan ekspansi global yang strategis."
+       data-lang-en="Inspired by the philosophy of dragons—strength, resilience, and dominance—DRAGON aims to create real value through staking, NFTs, and strategic global expansion.">
+      Terinspirasi dari filosofi naga—kekuatan, ketahanan, dan dominasi—DRAGON bertujuan
+      menciptakan nilai nyata melalui staking, NFT, dan ekspansi global yang strategis.
+    </p>
+
+    <h2 data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500" data-lang-id="Visi" data-lang-en="Vision">Vision</h2>
+    <p data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500" data-lang-id="Menjadi ekosistem blockchain yang diakui secara global dengan kepemilikan komunitas yang kuat, utilitas nyata, dan pertumbuhan pasar yang berkelanjutan."
+       data-lang-en="To become a globally recognized blockchain ecosystem with strong community ownership, real utility, and sustainable market growth.">
+      Menjadi ekosistem blockchain yang diakui secara global dengan kepemilikan komunitas
+      yang kuat, utilitas nyata, dan pertumbuhan pasar yang berkelanjutan.
+    </p>
+
+    <h2 data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="500" data-lang-id="Misi" data-lang-en="Mission">Mission</h2>
+    <ul data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="500" class="mission-list">
+      <li data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="500" data-lang-id="Membangun proyek kripto yang transparan dan adil" data-lang-en="Build a transparent and fair crypto project">Membangun proyek kripto yang transparan dan adil</li>
+      <li data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="500" data-lang-id="Memberdayakan komunitas melalui partisipasi terdesentralisasi" data-lang-en="Empower the community through decentralized participation">Memberdayakan komunitas melalui partisipasi terdesentralisasi</li>
+      <li data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="500" data-lang-id="Menyediakan nilai jangka panjang melalui produk berbasis utilitas" data-lang-en="Provide long-term value through utility-based products">Menyediakan nilai jangka panjang melalui produk berbasis utilitas</li>
+      <li data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="500" data-lang-id="Melakukan ekspansi global dengan kemitraan strategis" data-lang-en="Execute global expansion through strategic partnerships">Melakukan ekspansi global dengan kemitraan strategis</li>
+    </ul>
+
+  </div> <!-- tutup about-text -->
+
+  <div data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="500" class="about-image">
+    <img src="CoinDragon1.png" alt="Dragon Image">
+  </div>
+</section>
+
+
+
+ <!-- TRUST -->
+  <section class="trust">
+  <div data-aos="zoom-out-right" data-aos-duration="1500" class="trust-card">
+    <span class="trust-icon">🔍</span>
+    <h3 data-lang-id="Transparansi" data-lang-en="Transparency">Transparansi</h3>
+    <p data-lang-id="Komunikasi terbuka dan smart contract yang dapat diverifikasi."
+       data-lang-en="Open communication and verifiable smart contracts.">
+      Komunikasi terbuka dan smart contract yang dapat diverifikasi.
+    </p>
+  </div>
+
+  <div data-aos="zoom-out-right" data-aos-duration="1500"  class="trust-card">
+    <span class="trust-icon">👥</span>
+    <h3 data-lang-id="Komunitas Utama" data-lang-en="Community Focus">Komunitas Utama</h3>
+    <p data-lang-id="Holder adalah fondasi utama dan penggerak ekosistem DRAGON."
+       data-lang-en="Holders are the main foundation and drivers of the DRAGON ecosystem.">
+      Holder adalah fondasi utama dan penggerak ekosistem DRAGON.
+    </p>
+  </div>
+
+  <div data-aos="zoom-out-right" data-aos-duration="1500" class="trust-card">
+    <span class="trust-icon">🛡</span>
+    <h3 data-lang-id="Keamanan" data-lang-en="Security">Keamanan</h3>
+    <p data-lang-id="Smart contract yang aman serta manajemen risiko berlapis."
+       data-lang-en="Secure smart contracts with layered risk management.">
+      Smart contract yang aman serta manajemen risiko berlapis.
+    </p>
+  </div>
+
+  <div data-aos="zoom-out-right" data-aos-duration="1500" class="trust-card">
+    <span class="trust-icon">♻️</span>
+    <h3 data-lang-id="Keberlanjutan" data-lang-en="Sustainability">Keberlanjutan</h3>
+    <p data-lang-id="Fokus pada pertumbuhan jangka panjang, bukan sekadar hype."
+       data-lang-en="Focus on long-term growth, not just hype.">
+      Fokus pada pertumbuhan jangka panjang, bukan sekadar hype.
+    </p>
+  </div>
+</section>
+
+
+    <!-- use case -->
+ <section class="token-overview">
+  <h2 data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1000" data-lang-id="Gambaran Use Case" data-lang-en="Use Case">Use Case</h2>
+  <p data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="900" class="token-subtitle"
+     data-lang-id="Gambaran umum token DRAGON dan utilitas utama dalam ekosistem."
+     data-lang-en="Overview of DRAGON token and its main utilities in the ecosystem.">
+    Gambaran umum token DRAGON dan utilitas utama dalam ekosistem.
+  </p>
+
+  <div class="token-grid">
+    <div data-aos="zoom-out-right" data-aos-duration="1500" class="token-info">
+      <div class="info-row">
+        <span data-lang-id="Nama Token" data-lang-en="Token Name">Token Name</span>
+        <strong>DRAGON</strong>
+      </div>
+      <div class="info-row">
+        <span data-lang-id="Tipe Token" data-lang-en="Token Type">Token Type</span>
+        <strong>Smart Contract Token</strong>
+      </div>
+      <div class="info-row">
+        <span data-lang-id="Metode Peluncuran" data-lang-en="Launch Method">Launch Method</span>
+        <strong>Fair Launch</strong>
+      </div>
+      <div class="info-row">
+        <span data-lang-id="Utilitas Utama" data-lang-en="Main Utility">Main Utility</span>
+        <strong>Staking, NFT, Governance</strong>
+      </div>
+    </div>
+
+    <div class="usecase-container">
+      <div data-aos="zoom-in-up" data-aos-duration="1500" class="usecase-card">
+        <div  class="usecase-icon">📈</div>
+        <h3 data-lang-id="Staking" data-lang-en="Staking">Staking</h3>
+        <p data-lang-id="Holder DRAGON dapat melakukan staking untuk memperoleh reward, mendorong holding jangka panjang, dan menjaga stabilitas ekosistem."
+           data-lang-en="DRAGON holders can stake to earn rewards, encourage long-term holding, and maintain ecosystem stability.">
+          Holder DRAGON dapat melakukan staking untuk memperoleh reward,
+          mendorong holding jangka panjang, dan menjaga stabilitas ekosistem.
+        </p>
+      </div>
+
+      <div data-aos="zoom-in-up" data-aos-duration="1500" class="usecase-card">
+        <div class="usecase-icon">🎨</div>
+        <h3 data-lang-id="Ekosistem NFT" data-lang-en="NFT Ecosystem">Ekosistem NFT</h3>
+        <p data-lang-id="Koleksi NFT DRAGON memberikan utilitas tambahan seperti akses eksklusif, peningkatan reward staking, dan fitur khusus dalam ekosistem."
+           data-lang-en="DRAGON NFT collection provides additional utilities such as exclusive access, enhanced staking rewards, and special ecosystem features.">
+          Koleksi NFT DRAGON memberikan utilitas tambahan seperti akses eksklusif,
+          peningkatan reward staking, dan fitur khusus dalam ekosistem.
+        </p>
+      </div>
+
+      <div data-aos="zoom-in-up" data-aos-duration="1500" class="usecase-card">
+        <div class="usecase-icon">🗳</div>
+        <h3 data-lang-id="Komunitas & Governance" data-lang-en="Community & Governance">Komunitas & Governance</h3>
+        <p data-lang-id="Pada tahap lanjutan, holder akan memiliki hak partisipasi dalam pengambilan keputusan melalui sistem governance terdesentralisasi."
+           data-lang-en="At later stages, holders will have participatory rights in decision-making via a decentralized governance system.">
+          Pada tahap lanjutan, holder akan memiliki hak partisipasi dalam
+          pengambilan keputusan melalui sistem governance terdesentralisasi.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+const phases = {
+  1: {
+    id: `
+      <h3>🔥 Fase 1 — Genesis</h3>
+      <ul>
+        <li>Fair Launch</li>
+        <li>Komunitas Kuat</li>
+        <li>Investor Private</li>
+        <li>Guerrilla Marketing</li>
+        <li>500+ Holder</li>
+      </ul>
+    `,
+    en: `
+      <h3>🔥 Phase 1 — Genesis</h3>
+      <ul>
+        <li>Fair Launch</li>
+        <li>Strong Community</li>
+        <li>Private Investors</li>
+        <li>Guerrilla Marketing</li>
+        <li>500+ Holders</li>
+      </ul>
+    `
+  },
+  2: {
+    id: `
+      <h3>🚀 Fase 2 — Pertumbuhan</h3>
+      <ul>
+        <li>1,000+ Holder</li>
+        <li>Listing CoinGecko</li>
+        <li>Listing CoinMarketCap</li>
+        <li>KOL Global</li>
+      </ul>
+    `,
+    en: `
+      <h3>🚀 Phase 2 — Growth</h3>
+      <ul>
+        <li>1,000+ Holders</li>
+        <li>CoinGecko Listing</li>
+        <li>CoinMarketCap Listing</li>
+        <li>Global KOL</li>
+      </ul>
+    `
+  },
+  3: {
+    id: `
+      <h3>⚙️ Fase 3 — Utilitas</h3>
+      <ul>
+        <li>Staking dApp (Beta)</li>
+        <li>Pembaruan Smart Contract</li>
+        <li>Koleksi NFT</li>
+      </ul>
+    `,
+    en: `
+      <h3>⚙️ Phase 3 — Utility</h3>
+      <ul>
+        <li>Staking dApp (Beta)</li>
+        <li>Smart Contract Upgrade</li>
+        <li>NFT Collection</li>
+      </ul>
+    `
+  },
+  4: {
+    id: `
+      <h3>👑 Fase 4 — Dominasi</h3>
+      <ul>
+        <li>Listing CEX Tier-1</li>
+        <li>Ekspansi Asia</li>
+        <li>Market Cap $100M+</li>
+      </ul>
+    `,
+    en: `
+      <h3>👑 Phase 4 — Dominance</h3>
+      <ul>
+        <li>Tier-1 CEX Listing</li>
+        <li>Asia Expansion</li>
+        <li>$100M+ Market Cap</li>
+      </ul>
+    `
+  }
+};
+
+let currentLang = 'en'; // default bahasa
+
+function switchLanguage(lang){
+  currentLang = lang;
+  // update konten roadmap sesuai fase yang terakhir ditampilkan
+  const content = document.getElementById("roadmapContent");
+  const phaseNumber = content.dataset.currentPhase || 0;
+  if(phaseNumber) content.innerHTML = phases[phaseNumber][currentLang];
+}
+
+// fungsi untuk menampilkan fase
+function showPhase(phase){
+  const content = document.getElementById("roadmapContent");
+  content.innerHTML = phases[phase][currentLang];
+  content.dataset.currentPhase = phase; // simpan fase saat ini
+}
+
+// contoh tombol bahasa
+document.getElementById("idBtn").addEventListener("click", ()=>switchLanguage("id"));
+document.getElementById("enBtn").addEventListener("click", ()=>switchLanguage("en"));
+</script>
+
+
+<!-- Roadmap -->
+<section data-aos="zoom-in-up" data-aos-duration="1500" class="dragon-circle-roadmap">
+  <h2 data-lang-id="Roadmap DRAGON" data-lang-en="DRAGON ROADMAP">DRAGON ROADMAP</h2>
+  <p class="subtitle" data-lang-id="Klik lingkaran untuk menjelajahi perjalanan kami" data-lang-en="Click the circle to explore our journey">
+    Click the circle to explore our journey
+  </p>
+
+  <div class="circle-container">
+    <div class="center-content" id="roadmapContent">
+      <h4 data-lang-id="🐉 DRAGON" data-lang-en="🐉 DRAGON">🐉 DRAGON</h4>
+      <p data-lang-id="Pilih fase untuk melihat detail" data-lang-en="Select a phase to view details">
+        Select a phase to view details
+      </p>
+    </div>
+
+    <div class="node node1" onclick="showPhase(1)">🔥</div>
+    <div class="node node2" onclick="showPhase(2)">🚀</div>
+    <div class="node node3" onclick="showPhase(3)">⚙️</div>
+    <div class="node node4" onclick="showPhase(4)">👑</div>
+  </div>
+</section>
+
+
+
+  
+  <!-- HOW TO BUY -->
+<section id="how-to-buy">
+  <h2 data-aos="fade-right" data-aos-duration="500" data-lang-id="Cara Membeli" data-lang-en="How to Buy">How to Buy</h2>
+  <div class="steps">
+    <a data-aos="flip-down" data-aos-duration="1700" href="https://app.binance.com/uni-qr/web3-token-details?utm_medium=share&tokenCA=HDXJehaWuZckkcBHvh5VaKZPSrCGNs8oFawrz8HzjBAb&binanceChainId=CT_501&chain=sol" class="step">
+      <img  src="Binance.png" 
+           alt="Create Wallet" 
+           data-lang-id-alt="Buat Wallet" 
+           data-lang-en-alt="Create Wallet">
+    </a>
+    <a data-aos="flip-down" data-aos-duration="1900" href="https://www.mexc.fm/id-ID/dex/trade?pair_ca=FRjuCoy8PqGnVdW3fqjiXEfPoix9teyZ3RHkB32fahWm&chain_id=100000&token_ca=HDXJehaWuZckkcBHvh5VaKZPSrCGNs8oFawrz8HzjBAb&from=search" class="step">
+      <img src="MEXC.png" 
+           alt="Buy Coin" 
+           data-lang-id-alt="Beli Koin" 
+           data-lang-en-alt="Buy Coin">
+    </a>
+    <a data-aos="flip-down" data-aos-duration="2100" href="https://phantom.com/tokens/solana/HDXJehaWuZckkcBHvh5VaKZPSrCGNs8oFawrz8HzjBAb" class="step">
+      <img src="Phantom.png" 
+           alt="Swap DRAGON" 
+           data-lang-id-alt="Tukar DRAGON" 
+           data-lang-en-alt="Swap DRAGON">
+    </a>
+    <a data-aos="flip-down" data-aos-duration="2400" href="https://www.gate.com/id/alpha/sol-HDXJehaWuZckkcBHvh5VaKZPSrCGNs8oFawrz8HzjBAb" class="step">
+      <img src="Gateio.png" 
+           alt="Stake DRAGON" 
+           data-lang-id-alt="Stake DRAGON" 
+           data-lang-en-alt="Stake DRAGON">
+    </a>
+    <a data-aos="flip-down" data-aos-duration="2600" href="https://web3.okx.com/id/web3/detail/501/HDXJehaWuZckkcBHvh5VaKZPSrCGNs8oFawrz8HzjBAb" class="step">
+      <img src="OKX.png" 
+           alt="Stake DRAGON" 
+           data-lang-id-alt="Stake DRAGON" 
+           data-lang-en-alt="Stake DRAGON">
+    </a>
+        <a data-aos="flip-down" data-aos-duration="2600" href="https://www.bitget.com/on-chain/sol/HDXJehaWuZckkcBHvh5VaKZPSrCGNs8oFawrz8HzjBAb" class="step">
+      <img src="Bitget.png" 
+           alt="Stake DRAGON" 
+           data-lang-id-alt="Stake DRAGON" 
+           data-lang-en-alt="Stake DRAGON">
+    </a>
+  </div>
+</section>
+
+
+  <!-- COMMUNITY -->
+<section class="community">
+  <h2 data-lang-id="Bergabung dengan Komunitas Dragon" data-lang-en="Join The Dragon Community">Join The Dragon Community</h2>
+  <p data-lang-id="DRAGON dibangun oleh komunitas, untuk komunitas." data-lang-en="DRAGON is built by the community, for the community.">
+    DRAGON is built by the community, for the community.
+  </p>
+  <div class="socials">
+    <a href="https://t.me/DRAAGONX" class="btn icon-btn">
+      <img src="telegram.png" alt="Telegram">
+      TELEGRAM
+    </a>
+
+    <a href="https://x.com/drgnofficial?s=21" class="btn icon-btn">
+      <img src="X.png" alt="Twitter">
+      Twitter
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span data-lang-id="© 2025 DRAGON. Semua Hak Dilindungi." data-lang-en="© 2025 DRAGON. All Rights Reserved.">© 2025 DRAGON. All Rights Reserved.</span><br>
+  <span data-lang-id="Investasi cryptocurrency membawa risiko tinggi." data-lang-en="Cryptocurrency investments carry high risk.">Cryptocurrency investments carry high risk.</span>
+</footer>
+
+  <script>
+const idBtn = document.getElementById("idBtn");
+const enBtn = document.getElementById("enBtn");
+
+function switchLanguage(lang){
+  const elements = document.querySelectorAll("[data-lang-id]");
+  elements.forEach(el=>{
+    el.textContent = lang === "id" ? el.dataset.langId : el.dataset.langEn;
+  });
+}
+
+idBtn.addEventListener("click", ()=>switchLanguage("id"));
+enBtn.addEventListener("click", ()=>switchLanguage("en"));
+
+const hamburgerBtn = document.getElementById("hamburgerBtn");
+const navMenu = document.getElementById("navMenu");
+
+hamburgerBtn.addEventListener("click", () => {
+  navMenu.classList.toggle("active");
+});
+
+</script>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+
+</body>
+</html>
